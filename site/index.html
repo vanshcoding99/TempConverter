@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TempConverter</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            max-width: 720px;
+            margin: 40px auto;
+            padding: 0 20px;
+            color: #222;
+            line-height: 1.5;
+        }
+        h1 { color: #1f4e79; margin-bottom: 4px; }
+        .subtitle { color: #666; margin-top: 0; }
+        ul { padding-left: 20px; }
+        .links a {
+            display: inline-block;
+            margin: 8px 12px 8px 0;
+            padding: 10px 16px;
+            background: #1f4e79;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+        .links a:hover { background: #163a5a; }
+        footer { margin-top: 40px; color: #888; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <h1>TempConverter</h1>
+    <p class="subtitle">COMP 3520 Software Engineering, Assignment 5: Clean Code, Testing and CI/CD Pipeline</p>
+
+    <p><strong>Author:</strong> Vansh Sharma</p>
+    <p><strong>Project:</strong> TempConverter, a Java console program that converts temperatures.
+        Every push to <code>main</code> is built, tested and deployed here by a 4-stage GitHub Actions pipeline
+        (Source, Build, Test, Deploy).</p>
+
+    <h2>Supported conversions</h2>
+    <ul>
+        <li>Celsius to Fahrenheit</li>
+        <li>Fahrenheit to Celsius</li>
+        <li>Celsius to Kelvin</li>
+    </ul>
+
+    <div class="links">
+        <a href="test-results.html">Latest test results</a>
+        <a href="download/">Download the JAR</a>
+    </div>
+
+    <footer>Thompson Rivers University, Fall 2026</footer>
+</body>
+</html>
